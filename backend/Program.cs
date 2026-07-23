@@ -2,6 +2,7 @@ using System.Collections.Concurrent;
 using Microsoft.OpenApi.Models;
 
 var builder = WebApplication.CreateBuilder(args);
+int quantidade = "valor inválido";
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(options =>
